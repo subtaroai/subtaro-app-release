@@ -59,6 +59,8 @@ Subtaro needs the internet to set up and while it works, so your minutes and pla
 - Linux AppImage: run `chmod +x Subtaro-*.AppImage` first.
 
 ## Help
+
+Watch tutorials and updates on the [Subtaro YouTube channel](https://www.youtube.com/@Subtaroai).
 Use **Help** in the app's Settings, or write to **subtaroai@gmail.com**. Website: [subtaro-app.vercel.app](https://subtaro-app.vercel.app). [Terms](https://subtaro-app.vercel.app/terms) and [Privacy](https://subtaro-app.vercel.app/privacy).
 
 ## Licence
